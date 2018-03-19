@@ -8,7 +8,7 @@
         <tr>
             <th>General</th>
             <th>Personalized product recommendations</th>
-            <th>xxx</th>
+            <th>title<a href="http://www.baidu.com"</a></th>
             <th>xxx</th>
         </tr>
         <tr>
