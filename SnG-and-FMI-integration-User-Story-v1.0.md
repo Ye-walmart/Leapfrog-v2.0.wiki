@@ -1,14 +1,14 @@
-Target:
+### Target
 * Only link SnG and FMI when user select store of #2800 (super) and #1059(hyper)
 * Light link so that user need to jump between two mini-programs
 * Launch product recommendation enabled by WeChat personalization API in this flow
 
-Benefits
+###Benefits
 * User can experience a closed-loop experience: search an item, find it using map, scan the code, and purchase it. 
 * Traffic flow into FMI from SnG
 * Test and understand the personalization API effect through A/B test
 
-User story version A
+###User story version A
 1. User select store 2800 or 1059 and see a different homepage with a search bar
 2. User input the search keyword and confirm to search
 3. User jump to FMI (repeat user) and land in the search result of that store
@@ -17,7 +17,7 @@ User story version A
 5. User jump to SnG scan window and scan an item
 6. The item is added into user's shopping cart
 
-User story version B
+###User story version B
 1. User select store 2800 or 1059 and see a different homepage with a search button
 3. User press the button and jump to FMI (repeat user) and land at the homepage of FMI with store selected
 3. User press the button and jump to FMI （first-time user) agree permission first and land at the homepage of FMI with store selected
